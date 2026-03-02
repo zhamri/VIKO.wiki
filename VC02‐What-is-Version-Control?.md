@@ -17,6 +17,11 @@ Version Control is a system that:
    * Pull Requests
    * CI/CD integration
 
+## Example:
+1. https://github.com/microsoft/vscode
+1. https://github.com/torvalds/linux
+1. https://github.com/git/git
+
 ## References:
 1. https://git-scm.com/
 1. https://git-scm.com/book/en/v2 (book)
